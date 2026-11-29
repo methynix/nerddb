@@ -8,5 +8,7 @@ typedef struct {
     const char * path;
 } NERDDB;
 
-int open_db(NERDDB* db,const char path);
-void close_db(NERDDB* db);
+int ndb_open(NERDDB* db,const char* path);
+void ndb_close(NERDDB* db);
+
+#endif

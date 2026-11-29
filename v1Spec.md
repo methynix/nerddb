@@ -31,3 +31,8 @@ Every record appended to `data.ndb` follows this exact byte layout:
 * **Max Key Size:** 4 KB
 * **Max Value Size:** 1 MB
 * **Concurrency:** Single-process only (v0.1).
+
+make
+./nerddb set lang C
+./nerddb get lang
+ls -la data.ndb
